@@ -68,6 +68,8 @@ npm test
 
 ```text
 .
+├── .github/
+│   └── pull_request_template.md  # PR template with required review sections
 ├── docs/
 │   ├── PRD.md                 # Product requirements (sample)
 │   └── PROBLEM_STATEMENT.md   # Problem statement (sample)
